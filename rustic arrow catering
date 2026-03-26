@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rustic Arrow Catering</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f5f0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #6b4f3b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navigation */
+nav {
+    background-color: #8b6a50;
+    text-align: center;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+}
+
+/* Services */
+.services {
+    background: white;
+}
+
+/* Gallery */
+.gallery img {
+    width: 30%;
+    margin: 1%;
+    border-radius: 10px;
+}
+
+/* Contact */
+.contact {
+    background: #eee;
+}
+
+/* Buttons */
+button {
+    background-color: #6b4f3b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+    background-color: #25D366;
+}
+
+/* Floating WhatsApp */
+.floating-whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* Form */
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rustic Arrow Catering</h1>
+    <p>Quality Catering for Every Occasion in Vryheid</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Menu</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Us</h2>
+<p>
+Rustic Arrow Catering is based in Vryheid and provides professional catering
+for weddings, private events, and business conferences. We focus on quality,
+flavour, and excellent service.
+</p>
+</section>
+
+<section id="services" class="services">
+<h2>Our Services</h2>
+<ul>
+<li>Wedding Catering</li>
+<li>Corporate Conferences</li>
+<li>Private Events & Parties</li>
+<li>Buffets & Plated Meals</li>
+<li>Custom Menus</li>
+</ul>
+</section>
+
+<section id="gallery">
+<h2>Our Menu & Food</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/300" alt="Food 1">
+<img src="https://via.placeholder.com/300" alt="Food 2">
+<img src="https://via.placeholder.com/300" alt="Food 3">
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Book Us / Contact</h2>
+
+<p><strong>Phone:</strong> 066 273 8418</p>
+<p><strong>Location:</strong> Vryheid, South Africa</p>
+
+<!-- Booking Form -->
+<form onsubmit="sendToWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="text" id="event" placeholder="Type of Event" required>
+<input type="date" id="date" required>
+<textarea id="message" placeholder="More details..."></textarea>
+<button type="submit">Send Booking Request</button>
+</form>
+
+<!-- WhatsApp Button -->
+<br>
+<a href="https://wa.me/27662738418" target="_blank">
+<button class="whatsapp-btn">Chat on WhatsApp</button>
+</a>
+
+</section>
+
+<footer style="background:#6b4f3b;color:white;text-align:center;padding:15px;">
+<p>&copy; 2026 Rustic Arrow Catering</p>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="floating-whatsapp"
+href="https://wa.me/27662738418?text=Hello%20I%20am%20interested%20in%20your%20catering%20services"
+target="_blank">
+💬
+</a>
+
+<script>
+function sendToWhatsApp() {
+    let name = document.getElementById("name").value;
+    let event = document.getElementById("event").value;
+    let date = document.getElementById("date").value;
+    let message = document.getElementById("message").value;
+
+    let url = "https://wa.me/27662738418?text="
+        + "Name: " + name + "%0a"
+        + "Event: " + event + "%0a"
+        + "Date: " + date + "%0a"
+        + "Details: " + message;
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
